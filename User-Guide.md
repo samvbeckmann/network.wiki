@@ -25,7 +25,8 @@ There are three types of upgrades for a Nexus:
 - **Green LEDs:** Increase the capacity a Nexus can transfer in one action.
 - **Blue LEDs:** Increase the maximum range at which a Nexus can link.
 
-To add an upgrade to a Nexus, simply right click the Nexus with the upgrade. To remove upgrades, sneak-right click with an empty hand. Upgrades will be removed in the reverse order of which they are placed, like a stack. If there are no upgrades on the Nexus, the core will be removed.
+To add an upgrade to a Nexus, simply right click the Nexus with the upgrade. To remove upgrades, sneak-right click with an empty hand. Upgrades will be removed in the reverse order of which they are placed, like a stack. If there are no upgrades on the Nexus, the core will be removed.  
+**Note:** Most upgrades will be required on both sides of a transfer. For instance, if the Nexus sending the items has a speed upgrade, but the one receiving doesn't, the whole system will be forced to run at the lower clock speed.
 ![Picture of Upgrades](http://i.imgur.com/qgdBDfd.png)
 
 ## Moving Fluids
